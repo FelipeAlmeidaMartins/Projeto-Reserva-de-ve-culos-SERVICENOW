@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="5cdcb06983f0831018a6e530ceaad33b" label="Veiculos" max_length="40" name="u_veiculos" type="collection">
+        <element display="true" label="Modelo" max_length="40" name="u_modelo" type="string"/>
+        <element label="Marca" max_length="40" name="u_marca" type="string"/>
+        <element label="Status" max_length="40" name="u_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Reservado" sequence="1" value="reservado"/>
+                <element inactive_on_update="false" label="Disponivel" sequence="0" value="disponivel"/>
+                <element inactive_on_update="false" label="Manutenção" sequence="2" value="manuten_o"/>
+            </choice>
+        </element>
+        <element label="Placa" max_length="40" name="u_placa" type="integer"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="u_number" type="string"/>
+        <element label="Ano" max_length="40" name="u_ano" type="integer"/>
+    </element>
+</database>

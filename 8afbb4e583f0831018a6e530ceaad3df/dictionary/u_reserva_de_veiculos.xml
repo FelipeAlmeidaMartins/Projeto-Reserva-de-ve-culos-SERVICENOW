@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="5a4041218334831018a6e530ceaad3ca" label="Reserva de Veiculos" max_length="40" name="u_reserva_de_veiculos" type="collection">
+        <element label="Usuario" max_length="32" name="u_usuario" read_only="true" reference="sys_user" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="u_number" type="string"/>
+        <element label="Veiculo" max_length="32" name="u_veiculo" reference="u_veiculos" type="reference"/>
+        <element label="Status" max_length="40" name="u_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="cancelado" sequence="2" value="cancelado"/>
+                <element inactive_on_update="false" label="Pendente" sequence="0" value="pendente"/>
+                <element inactive_on_update="false" label="Aprovado" sequence="1" value="aprovado"/>
+            </choice>
+        </element>
+        <element label="Data final" max_length="40" name="u_data_final" type="glide_date"/>
+        <element label="Data de inicio" max_length="40" name="u_data_de_inicio" type="glide_date"/>
+        <index name="index">
+            <element name="u_usuario"/>
+        </index>
+        <index name="index2">
+            <element name="u_veiculo"/>
+        </index>
+    </element>
+</database>
